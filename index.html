@@ -1,0 +1,91 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Crypset: Crypto Asset Counter Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dark-mode">
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo" id="logo">Crypset</div>
+                <div class="menu-toggle" id="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#why-crypset" id="nav-why">Why Crypset</a></li>
+                    <li><a href="#features" id="nav-features">Features</a></li>
+                    <li><a href="https://crypset-crypto.vercel.app/" target="_blank" class="btn btn-primary" id="nav-go-to-site">Go to Site</a></li>
+                    <li>
+                        <select id="language-switcher" class="language-switcher">
+                            <option value="en">EN</option>
+                            <option value="id">ID</option>
+                        </select>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title" id="hero-title">Crypset: Your Modern Crypto Asset Dashboard</h1>
+                <p class="hero-description" id="hero-desc">Track your crypto assets effortlessly with real-time data from CoinGecko. Built with Next.js and Tailwind CSS for a sleek, responsive experience.</p>
+                <a href="https://crypset-crypto.vercel.app/" target="_blank" class="btn btn-hero" id="hero-btn">Get Started Now</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-crypset" class="why">
+        <div class="container">
+            <h2 class="section-title" id="why-title">Why Crypset?</h2>
+            <p class="why-description" id="why-desc">Many people have to log into multiple crypto wallets, entering PINs just to check their asset values, or switch between platforms to calculate total holdings. With Crypset, simply input the coins you've bought from anywhere, add your purchase prices, and aggregate everything in one list. Instantly view all your crypto assets without switching platforms or entering PINs. It's based on local storage for authentication—as long as you don't clear your browser cache, your data stays safe and secure. Plus, it uses minimal browser storage space.</p>
+            <img src="assets/image.jpeg" alt="Crypset Preview" class="why-image">
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title" id="features-title">Key Features</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-coins feature-icon"></i>
+                    <h3 id="feature-asset-title">Asset Tracking</h3>
+                    <p id="feature-asset-desc">Add regular coins (e.g., Bitcoin via CoinGecko API) faster and quicker.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-sync feature-icon"></i>
+                    <h3 id="feature-realtime-title">Real-Time Data</h3>
+                    <p id="feature-realtime-desc">Fetches current prices and 24h percentage changes from CoinGecko (no API key required).</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-calculator feature-icon"></i>
+                    <h3 id="feature-total-title">Total Value Calculation</h3>
+                    <p id="feature-total-desc">Computes combined asset value and overall percentage change.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-chart-line feature-icon"></i>
+                    <h3 id="feature-chart-title">Chart Visualization</h3>
+                    <p id="feature-chart-desc">Simple line chart showing financial development (simulated history; expandable to real data).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p id="footer-text">&copy; 2025 Crypset. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
